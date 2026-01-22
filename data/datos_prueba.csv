@@ -1,0 +1,5 @@
+id,nombre,descripcion,categoria,precio,cantidad
+P001,Mouse,Mouse inalámbrico,Perifericos,8990,10
+P002,Teclado,Teclado mecanico,Perifericos,25990,5
+P003,Monitor,Monitor 24 pulgadas,Pantallas,149990,3
+P004,Notebook,Notebook 8GB RAM,Computadores,599990,2

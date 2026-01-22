@@ -1,0 +1,32 @@
+SALIDA ESPERADA – LISTAR PRODUCTOS
+
+ID: P001
+Nombre: Mouse
+Descripcion: Mouse inalámbrico
+Categoria: Perifericos
+Precio: 8990
+Cantidad: 10
+-----------------------
+
+ID: P002
+Nombre: Teclado
+Descripcion: Teclado mecanico
+Categoria: Perifericos
+Precio: 25990
+Cantidad: 5
+-----------------------
+
+ID: P003
+Nombre: Monitor
+Descripcion: Monitor 24 pulgadas
+Categoria: Pantallas
+Precio: 149990
+Cantidad: 3
+-----------------------
+
+ID: P004
+Nombre: Notebook
+Descripcion: Notebook 8GB RAM
+Categoria: Computadores
+Precio: 599990
+Cantidad: 2
